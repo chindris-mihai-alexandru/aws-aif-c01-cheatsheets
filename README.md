@@ -16,7 +16,7 @@ A read-only study sheet covering the five exam domains, shared as a page and as 
 - Guidelines for Responsible AI (14%)
 - Security, Compliance, and Governance for AI Solutions (14%)
 
-The published page has a light/dark toggle and links each service to the current AWS documentation; it is a static export of a SurfSense artifact. The Google Notebook carries the same study sheet.
+The published page has a light/dark toggle and links each service to the current AWS documentation; it is a static export of a SurfSense artifact. The Google Notebook holds its own notes for the same exam.
 
 ## Study resources
 
