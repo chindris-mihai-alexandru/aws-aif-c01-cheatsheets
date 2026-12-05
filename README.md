@@ -8,7 +8,7 @@
 
 **AWS Certified AI Practitioner**
 
-A read-only study sheet covering the five exam domains:
+A read-only study sheet covering the five exam domains, shared as a page and as a Google Notebook.
 
 - Fundamentals of AI and ML (20%)
 - Fundamentals of Generative AI (24%)
@@ -16,7 +16,7 @@ A read-only study sheet covering the five exam domains:
 - Guidelines for Responsible AI (14%)
 - Security, Compliance, and Governance for AI Solutions (14%)
 
-The page has a light/dark toggle and links each service to the current AWS documentation. It is a static export of a SurfSense artifact.
+The published page has a light/dark toggle and links each service to the current AWS documentation; it is a static export of a SurfSense artifact. The Google Notebook carries the same study sheet.
 
 ## Study resources
 
