@@ -1,3 +1,5 @@
+<img src="assets/surfsense-logo.png" alt="SurfSense" width="80" align="right">
+
 # AWS Certified AI Practitioner (AIF-C01) cheat sheet
 
 A read-only study sheet covering the five exam domains:
