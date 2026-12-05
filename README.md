@@ -2,6 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/surfsense-mark-dark.png">
   <img src="assets/surfsense-mark-light.png" alt="SurfSense" width="80" align="right">
 </picture>
+<a href="https://notebook.google.com/notebook/9db723f5-c789-40bf-ab89-7e15e17b16fb"><img src="assets/google-g.png" alt="Google Notebook" width="80" align="right"></a>
 
 # AIF-C01 cheat sheet
 
