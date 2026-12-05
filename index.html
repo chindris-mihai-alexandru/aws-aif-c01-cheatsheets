@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AWS Certified AI Practitioner AIF-C01 Cheat Sheet</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 3rem 1.25rem 4rem; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1d1d1f; background: #fbfbfd; }
+main { max-width: 48rem; margin: 0 auto; }
+.eyebrow { margin: 0 0 .4rem; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #6e6e73; }
+h1 { margin: 0 0 .35rem; font-size: 2rem; line-height: 1.2; letter-spacing: -.02em; }
+.meta { margin: 0 0 2rem; color: #6e6e73; font-size: .9rem; }
+h2 { margin: 2rem 0 .6rem; font-size: 1.35rem; }
+h3 { margin: 1.6rem 0 .5rem; font-size: 1.1rem; }
+p, ul, ol, pre, table, blockquote { margin: 0 0 1rem; }
+pre { padding: 1rem; overflow-x: auto; border-radius: .6rem; background: #f1f1f4; font-size: .85rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+pre code { font-size: inherit; }
+blockquote { padding-left: 1rem; border-left: 3px solid #d2d2d7; color: #6e6e73; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { padding: .5rem .6rem; border-bottom: 1px solid #e5e5ea; text-align: left; }
+a { color: #0066cc; }
+footer { max-width: 48rem; margin: 3rem auto 0; padding-top: 1rem; border-top: 1px solid #e5e5ea; color: #6e6e73; font-size: .8rem; }
+@media (prefers-color-scheme: dark) {
+  body { color: #f5f5f7; background: #111113; }
+  .eyebrow, .meta, footer { color: #a1a1a6; }
+  pre { background: #1c1c1f; }
+  blockquote, th, td, footer { border-color: #2c2c2e; }
+  a { color: #4da3ff; }
+}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Exported from SurfSense</p>
+<h1>AWS Certified AI Practitioner AIF-C01 Cheat Sheet</h1>
+<p class="meta">Markdown &middot; read-only copy</p>
+<h2>Fundamentals of AI and ML</h2>
+<ul>
+<li><strong>AI</strong>: Broad field of creating systems that perform tasks requiring human intelligence.</li>
+<li><strong>ML</strong>: Subset of AI that uses data to learn patterns and make predictions.</li>
+<li><strong>Deep learning</strong>: ML approach using neural networks with multiple layers to model complex patterns.</li>
+<li><strong>Generative AI</strong>: AI that creates new content (text, images, audio) based on learned patterns.</li>
+<li><strong>Foundation model</strong>: Large-scale pre-trained model that can be adapted for various tasks.</li>
+<li><strong>LLM</strong>: Large Language Model that generates human-like text.</li>
+<li><strong>Token</strong>: Smallest unit of text input processed by a model (e.g., a word or subword).</li>
+<li><strong>Embedding</strong>: Numerical vector representing the meaning of a word or phrase.</li>
+<li><strong>Vector</strong>: Mathematical representation of data used in models for similarity comparisons.</li>
+<li><strong>RAG</strong>: Retrieval-Augmented Generation that fetches relevant information from external sources before generating responses.</li>
+<li><strong>Agent</strong>: Autonomous system that can perform tasks, make decisions, and interact with environments.</li>
+<li><strong>Prompt engineering</strong>: Technique of crafting effective input prompts to guide AI behavior.</li>
+<li><strong>Fine-tuning</strong>: Process of adapting a pre-trained model to a specific task using custom data.</li>
+<li><strong>Inference</strong>: Process of using a trained model to make predictions or generate output.</li>
+<li><strong>Context window</strong>: Maximum length of input text a model can process at once.</li>
+<li><strong>Temperature</strong>: Controls randomness in model output (higher = more diverse responses).</li>
+<li><strong>Top-p</strong>: Limits output diversity by selecting the most probable tokens up to a cumulative probability threshold.</li>
+</ul>
+<h2>Fundamentals of Generative AI</h2>
+<ul>
+<li><strong>Amazon SageMaker JumpStart</strong>: Offers pre-built templates and pre-trained models (text/image generation) for rapid deployment with minimal coding.</li>
+<li><strong>Amazon Bedrock</strong>: Fully managed service providing access to Foundation models via a single API; no infrastructure or code management required.</li>
+<li><strong>Amazon Bedrock Playground</strong>: Interactive environment for testing and experimenting with models.</li>
+<li><strong>Amazon Q</strong>: AI-powered assistant that can understand and work with company data and systems.</li>
+<li><strong>Amazon Comprehend</strong>: Analyzes text for sentiment, entities, and topics.</li>
+<li><strong>Transcribe</strong>: Converts audio to text.</li>
+<li><strong>Translate</strong>: Translates text between languages.</li>
+<li><strong>Lex</strong>: Enables building conversational AI (chatbots).</li>
+<li><strong>Polly</strong>: Synthesizes natural-sounding speech from text.</li>
+<li><strong>Rekognition</strong>: Detects objects, faces, and text in images or videos.</li>
+<li><strong>Textract</strong>: Extracts text from scanned documents and PDFs.</li>
+<li><strong>Kendra</strong>: Enables search across unstructured data using AI.</li>
+<li><strong>Personalize</strong>: Recommends content based on user behavior.</li>
+<li><strong>Forecast</strong>: Predicts future trends from time-series data.</li>
+<li><strong>Fraud Detector</strong>: Identifies potential fraudulent activity in real time.</li>
+<li><strong>Macie</strong>: Detects sensitive data and classifies it for security.</li>
+<li><strong>PrivateLink</strong>: Provides private connectivity between AWS VPCs and on-premises systems.</li>
+<li><strong>IAM</strong>: Controls access to AWS resources using roles, policies, and permissions.</li>
+<li><strong>CloudWatch</strong>: Monitors and logs system performance and model activity.</li>
+<li><strong>CloudTrail</strong>: Tracks API calls and user actions for auditing and security.</li>
+</ul>
+<h2>Applications of Foundation Models</h2>
+<ul>
+<li><strong>Model choice</strong>: Selecting a Foundation model based on use case (e.g., text, image, audio).</li>
+<li><strong>Playground</strong>: Allows users to test models interactively before deployment.</li>
+<li><strong>Knowledge bases</strong>: Enable models to retrieve information from internal company data.</li>
+<li><strong>Agents</strong>: Automate workflows by combining model outputs with actions.</li>
+<li><strong>Guardrails</strong>: Built-in rules to enforce safety, compliance, and ethical behavior.</li>
+<li><strong>Evaluation</strong>: Tools to assess model performance and accuracy.</li>
+<li><strong>Custom models</strong>: Option to fine-tune or build models using your own data (requires some code or infrastructure).</li>
+</ul>
+<h2>Guidelines for Responsible AI</h2>
+<ul>
+<li><strong>Bias</strong>: Unfair or skewed outcomes due to training data or model design.</li>
+<li><strong>Fairness</strong>: Ensuring equitable treatment across different user groups.</li>
+<li><strong>Explainability</strong>: Ability to trace and understand how decisions are made.</li>
+<li><strong>Transparency</strong>: Clear documentation of model purpose, limitations, and data sources.</li>
+<li><strong>Privacy</strong>: Protecting sensitive data through masking, encryption, and access controls.</li>
+<li><strong>Security</strong>: Using IAM, encryption, and GuardDuty to defend against threats.</li>
+<li><strong>Governance</strong>: Policies and processes to manage AI use across the organization.</li>
+<li><strong>Model cards</strong>: Standardized documents describing model performance, limitations, and intended use.</li>
+<li><strong>Data lineage</strong>: Tracking data from source through transformations to ensure traceability and compliance.</li>
+</ul>
+<p>Exam traps:</p>
+<ul>
+<li>Misidentifying &quot;cross-domain performance&quot; as accuracy alone.</li>
+<li>Assuming all generative AI requires coding (some services like Bedrock and JumpStart support zero-code deployment).</li>
+<li>Confusing model guardrails with data encryption (guardrails are behavioral; encryption is data protection).</li>
+<li>Overlooking shared responsibility model (AWS manages cloud security; users manage application-level security).</li>
+</ul>
+<p>Check current AWS documentation.</p>
+
+</main>
+<footer>This is a read-only copy. It has no scripts and loads no external assets.</footer>
+</body>
+</html>
