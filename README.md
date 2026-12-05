@@ -1,4 +1,7 @@
-<img src="assets/surfsense-logo.png" alt="SurfSense" width="80" align="right">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/surfsense-mark-dark.png">
+  <img src="assets/surfsense-mark-light.png" alt="SurfSense" width="80" align="right">
+</picture>
 
 # AIF-C01 cheat sheet
 
