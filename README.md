@@ -20,7 +20,7 @@ The page has a light/dark toggle and links each service to the current AWS docum
 
 ## Study resources
 
-- [Published cheat sheet](https://chindris-mihai-alexandru.github.io/aws-aif-c01-cheatsheet/)
+- [SurfSense cheatsheet](https://chindris-mihai-alexandru.github.io/aws-aif-c01-cheatsheet/)
 - [Google Notebook cheatsheet](https://notebook.google.com/notebook/9db723f5-c789-40bf-ab89-7e15e17b16fb)
 
 Public artifact sharing is not live in SurfSense yet; follow [PR #2502](https://github.com/MODSetter/SurfSense/pull/2502) for status.
