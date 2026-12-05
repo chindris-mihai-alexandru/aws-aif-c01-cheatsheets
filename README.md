@@ -1,12 +1,13 @@
 # AWS Certified AI Practitioner (AIF-C01) cheat sheet
 
-A read-only, single-file study sheet covering the four exam domains:
+A read-only study sheet covering the five exam domains:
 
-- Fundamentals of AI and ML
-- Fundamentals of Generative AI
-- Applications of Foundation Models
-- Guidelines for Responsible AI
+- Fundamentals of AI and ML (20%)
+- Fundamentals of Generative AI (24%)
+- Applications of Foundation Models (28%)
+- Guidelines for Responsible AI (14%)
+- Security, Compliance, and Governance for AI Solutions (14%)
 
 Published at https://chindris-mihai-alexandru.github.io/aws-aif-c01-cheatsheet/
 
-Exported from SurfSense. The page has no scripts and loads no external assets.
+The page has a light/dark toggle and links each service to the current AWS documentation. It is a static export of a SurfSense artifact. Public artifact sharing is not live in SurfSense yet; follow [PR #2502](https://github.com/MODSetter/SurfSense/pull/2502) for status.
